@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 에이전트 결과와 실행 경로 평가</title>
+  <desc id="desc">같은 우산 판단 과제를 네 번 실행하고 최종 결과와 도구 경로를 각각 채점해 과제 성공률과 경로 일치율은 75퍼센트, 두 조건 동시 통과율은 50퍼센트로 계산하는 흐름</desc>
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="720" rx="28" fill="#f8fafc"/>
+  <text x="60" y="68" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="34" font-weight="700" fill="#0f172a">에이전트 평가: 결과와 경로를 따로 잰다</text>
+  <text x="60" y="106" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="19" fill="#475569">같은 입력을 반복해도 최종 성공과 도구 사용은 서로 다르게 실패할 수 있다.</text>
+
+  <rect x="60" y="150" width="270" height="450" rx="24" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+  <text x="95" y="198" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="22" font-weight="700" fill="#1d4ed8">고정 평가 세트</text>
+  <text x="95" y="238" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#334155">입력</text>
+  <rect x="95" y="255" width="200" height="72" rx="12" fill="#ffffff"/>
+  <text x="195" y="283" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="16" fill="#334155">비 예보를 확인해</text>
+  <text x="195" y="308" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="16" fill="#334155">우산 여부 결정</text>
+  <text x="95" y="370" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#334155">기대 결과</text>
+  <rect x="95" y="387" width="200" height="54" rx="12" fill="#ffffff"/>
+  <text x="195" y="421" text-anchor="middle" font-family="Consolas, monospace" font-size="17" font-weight="700" fill="#1d4ed8">umbrella=True</text>
+  <text x="95" y="484" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#334155">기대 경로</text>
+  <rect x="95" y="501" width="200" height="54" rx="12" fill="#ffffff"/>
+  <text x="195" y="535" text-anchor="middle" font-family="Consolas, monospace" font-size="17" font-weight="700" fill="#1d4ed8">get_weather</text>
+
+  <path d="M350 375 H430" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow-blue)"/>
+  <text x="364" y="348" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#2563eb">4회 실행</text>
+
+  <rect x="450" y="150" width="350" height="450" rx="24" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text x="485" y="198" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="22" font-weight="700" fill="#334155">실행별 채점</text>
+  <text x="485" y="236" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" fill="#64748b">실행</text>
+  <text x="610" y="236" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" fill="#64748b">결과</text>
+  <text x="718" y="236" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" fill="#64748b">경로</text>
+
+  <rect x="480" y="255" width="290" height="60" rx="12" fill="#f0fdf4"/>
+  <text x="505" y="291" font-family="Consolas, monospace" font-size="17" fill="#334155">run-1</text>
+  <text x="610" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15803d">✓</text>
+  <text x="718" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15803d">✓</text>
+
+  <rect x="480" y="330" width="290" height="60" rx="12" fill="#fff7ed"/>
+  <text x="505" y="366" font-family="Consolas, monospace" font-size="17" fill="#334155">run-2</text>
+  <text x="610" y="366" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15803d">✓</text>
+  <text x="718" y="366" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#c2410c">×</text>
+
+  <rect x="480" y="405" width="290" height="60" rx="12" fill="#fef2f2"/>
+  <text x="505" y="441" font-family="Consolas, monospace" font-size="17" fill="#334155">run-3</text>
+  <text x="610" y="441" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#dc2626">×</text>
+  <text x="718" y="441" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15803d">✓</text>
+
+  <rect x="480" y="480" width="290" height="60" rx="12" fill="#f0fdf4"/>
+  <text x="505" y="516" font-family="Consolas, monospace" font-size="17" fill="#334155">run-4</text>
+  <text x="610" y="516" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15803d">✓</text>
+  <text x="718" y="516" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15803d">✓</text>
+
+  <path d="M820 375 H900" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow-blue)"/>
+  <text x="838" y="348" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="16" font-weight="700" fill="#2563eb">집계</text>
+
+  <rect x="920" y="150" width="220" height="450" rx="24" fill="#f0fdf4" stroke="#4ade80" stroke-width="2"/>
+  <text x="955" y="198" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="22" font-weight="700" fill="#15803d">평가 결과</text>
+  <text x="1030" y="268" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#166534">과제 성공률</text>
+  <text x="1030" y="319" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#166534">75%</text>
+  <line x1="955" y1="351" x2="1105" y2="351" stroke="#86efac" stroke-width="2"/>
+  <text x="1030" y="397" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#166534">경로 일치율</text>
+  <text x="1030" y="448" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#166534">75%</text>
+  <rect x="950" y="493" width="160" height="78" rx="14" fill="#166534"/>
+  <text x="1030" y="522" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="15" font-weight="700" fill="#ffffff">동시 통과율</text>
+  <text x="1030" y="556" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">50%</text>
+
+  <text x="60" y="665" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="18" fill="#475569">결과 점수만 보면 run-2를, 경로 점수만 보면 run-3을 놓친다. 두 실패를 분리해야 수정 위치가 보인다.</text>
+</svg>

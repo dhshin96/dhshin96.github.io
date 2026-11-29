@@ -152,7 +152,7 @@ print(f"final={state} replans={replans} attempts={attempts}")
 
 ## 다음 글 예고
 
-다음 글에서는 같은 입력에 대한 여러 실행 결과를 기준표로 비교하는 **에이전트 평가**의 최소 구조를 구현한다.
+다음 글에서는 [같은 입력의 여러 실행을 과제 성공과 실행 경로로 나눠 채점하는 에이전트 평가]({{ '/posts/ai-agent-evaluation-task-trace/' | relative_url }})의 최소 구조를 구현한다.
 
 ## 참고 자료
 

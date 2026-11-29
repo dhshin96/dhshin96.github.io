@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">멀티모달 입력 단위와 검증 흐름</title>
+  <desc id="desc">텍스트 질문은 텍스트 토큰으로 준비하고, 96 곱하기 64 이미지는 32 곱하기 32 패치 여섯 개로 나눈다. 두 입력은 파일 형식, 크기, 질문 유무를 검사한 뒤 하나의 요청으로 묶여 멀티모달 모델에 전달된다.</desc>
+  <rect width="1200" height="680" rx="24" fill="#f7fafc"/>
+  <text x="54" y="60" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="30" font-weight="700" fill="#17324d">텍스트와 이미지를 한 요청으로 묶기</text>
+  <text x="54" y="94" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#52677a">입력 단위는 다르지만 검증 계약은 하나다</text>
+
+  <rect x="54" y="142" width="310" height="170" rx="22" fill="#ffffff" stroke="#9fb8d0" stroke-width="2"/>
+  <text x="209" y="184" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="21" font-weight="700" fill="#1d4f78">텍스트 질문</text>
+  <rect x="86" y="210" width="246" height="62" rx="13" fill="#e8f1f8"/>
+  <text x="209" y="236" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="16" fill="#17324d">“막대의 개수와</text>
+  <text x="209" y="259" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="16" fill="#17324d">최고값을 알려 주세요.”</text>
+  <text x="209" y="296" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="15" fill="#52677a">→ 텍스트 토큰</text>
+
+  <rect x="54" y="348" width="310" height="248" rx="22" fill="#ffffff" stroke="#c9b7e8" stroke-width="2"/>
+  <text x="209" y="390" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="21" font-weight="700" fill="#5b3e91">96 × 64 PNG</text>
+  <g transform="translate(89 418)">
+    <rect width="240" height="120" fill="#f3efff" stroke="#8066b3" stroke-width="2"/>
+    <path d="M80 0V120M160 0V120M0 60H240" stroke="#8066b3" stroke-width="2"/>
+    <rect x="12" y="36" width="20" height="18" fill="#8bb7d9"/>
+    <rect x="46" y="22" width="20" height="32" fill="#4f86b0"/>
+    <rect x="92" y="15" width="20" height="39" fill="#e2a64b"/>
+    <rect x="126" y="30" width="20" height="24" fill="#8bb7d9"/>
+    <rect x="174" y="8" width="20" height="46" fill="#d66a79"/>
+    <rect x="208" y="27" width="20" height="27" fill="#4f86b0"/>
+  </g>
+  <text x="209" y="570" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="15" fill="#52677a">32 × 32 → 3 × 2 = 6 patches</text>
+
+  <path d="M364 227 H475" stroke="#476b8e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M459 213 L477 227 L459 241" fill="none" stroke="#476b8e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M364 472 H420 V332 H475" fill="none" stroke="#476b8e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M459 318 L477 332 L459 346" fill="none" stroke="#476b8e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="497" y="188" width="280" height="300" rx="24" fill="#ffffff" stroke="#e2b36e" stroke-width="2"/>
+  <text x="637" y="235" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="23" font-weight="700" fill="#865d12">입력 계약 검사</text>
+  <rect x="535" y="267" width="204" height="48" rx="14" fill="#fff7df"/>
+  <text x="637" y="297" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#865d12">① 지원 파일 형식</text>
+  <rect x="535" y="333" width="204" height="48" rx="14" fill="#fff7df"/>
+  <text x="637" y="363" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#865d12">② 양수인 크기</text>
+  <rect x="535" y="399" width="204" height="48" rx="14" fill="#fff7df"/>
+  <text x="637" y="429" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" fill="#865d12">③ 비어 있지 않은 질문</text>
+  <text x="637" y="472" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="15" fill="#52677a">실패하면 호출 전에 중단</text>
+
+  <path d="M777 338 H876" stroke="#476b8e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M860 324 L878 338 L860 352" fill="none" stroke="#476b8e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="898" y="238" width="248" height="200" rx="24" fill="#e8f5ee" stroke="#8cc5a5" stroke-width="2"/>
+  <circle cx="1022" cy="302" r="35" fill="#ffffff" stroke="#56a478" stroke-width="3"/>
+  <path d="M1005 302 L1018 315 L1042 288" fill="none" stroke="#24804b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1022" y="370" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="23" font-weight="700" fill="#166534">검증된 한 요청</text>
+  <text x="1022" y="404" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="16" fill="#166534">텍스트 + 이미지 → 모델</text>
+
+  <rect x="497" y="530" width="649" height="82" rx="18" fill="#fff1f2" stroke="#e98a9a" stroke-width="2"/>
+  <text x="821" y="563" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="18" font-weight="700" fill="#9f1239">입력 통과 ≠ 답변 정확성</text>
+  <text x="821" y="591" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="16" fill="#9f1239">출력 구조와 실제 정답은 호출 뒤에 별도로 평가한다</text>
+  <text x="600" y="652" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="15" fill="#52677a">96 × 64 예제는 리사이즈 전 패치 수를 설명하기 위한 결정적 손계산이다</text>
+</svg>

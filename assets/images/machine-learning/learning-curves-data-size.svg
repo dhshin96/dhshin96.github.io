@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">학습 표본 수에 따른 학습 MSE와 검증 MSE의 변화</title>
+  <desc id="desc">학습 표본 수가 4개에서 64개로 늘어날 때 학습 MSE는 0.015에서 0.110으로 높아지고 검증 MSE는 0.271에서 0.115로 낮아진다. 두 곡선의 격차는 0.256에서 약 0.004로 좁아진다.</desc>
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <text x="48" y="48" fill="#0f172a" font-family="Arial, sans-serif" font-size="26" font-weight="700">데이터가 늘면 두 오차의 격차가 좁아진다</text>
+  <text x="48" y="78" fill="#475569" font-family="Arial, sans-serif" font-size="16">같은 선형회귀 모델 · 세로축은 낮을수록 좋은 평균제곱오차(MSE)</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="92" y="112" width="780" height="346" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <g stroke="#e2e8f0" stroke-width="1">
+      <path d="M110 140H850 M110 240H850 M110 340H850 M110 440H850"/>
+      <path d="M150 140V440 M320 140V440 M490 140V440 M660 140V440 M830 140V440" stroke-dasharray="4 6"/>
+    </g>
+    <g fill="#64748b" font-size="14">
+      <text x="72" y="145">0.30</text><text x="72" y="245">0.20</text>
+      <text x="72" y="345">0.10</text><text x="72" y="445">0.00</text>
+      <text x="145" y="480">4</text><text x="312" y="480">8</text>
+      <text x="480" y="480">16</text><text x="650" y="480">32</text><text x="820" y="480">64</text>
+    </g>
+    <text x="480" y="515" text-anchor="middle" fill="#334155" font-size="16" font-weight="700">학습 표본 수 m</text>
+    <text x="26" y="292" transform="rotate(-90 26 292)" text-anchor="middle" fill="#334155" font-size="16" font-weight="700">MSE</text>
+
+    <polyline points="150,425 320,375 490,374 660,334 830,330" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="150,169 320,282 490,313 660,317 830,325" fill="none" stroke="#f97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#2563eb" stroke="#ffffff" stroke-width="2">
+      <circle cx="150" cy="425" r="6"/><circle cx="320" cy="375" r="6"/><circle cx="490" cy="374" r="6"/><circle cx="660" cy="334" r="6"/><circle cx="830" cy="330" r="6"/>
+    </g>
+    <g fill="#f97316" stroke="#ffffff" stroke-width="2">
+      <circle cx="150" cy="169" r="6"/><circle cx="320" cy="282" r="6"/><circle cx="490" cy="313" r="6"/><circle cx="660" cy="317" r="6"/><circle cx="830" cy="325" r="6"/>
+    </g>
+
+    <g font-size="15" font-weight="700">
+      <rect x="566" y="128" width="126" height="30" rx="15" fill="#dbeafe"/>
+      <circle cx="584" cy="143" r="5" fill="#2563eb"/><text x="598" y="149" fill="#1e3a8a">학습 MSE</text>
+      <rect x="704" y="128" width="136" height="30" rx="15" fill="#ffedd5"/>
+      <circle cx="722" cy="143" r="5" fill="#f97316"/><text x="736" y="149" fill="#9a3412">검증 MSE</text>
+    </g>
+
+    <path d="M166 176V416" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M160 184L166 176L172 184 M160 408L166 416L172 408" fill="none" stroke="#64748b" stroke-width="2"/>
+    <rect x="188" y="211" width="190" height="62" rx="12" fill="#f1f5f9"/>
+    <text x="205" y="236" fill="#334155" font-size="15" font-weight="700">m=4 · 격차 0.256</text>
+    <text x="205" y="259" fill="#64748b" font-size="14">작은 표본의 우연에 민감</text>
+
+    <rect x="694" y="354" width="166" height="64" rx="12" fill="#dcfce7"/>
+    <text x="777" y="379" text-anchor="middle" fill="#166534" font-size="15" font-weight="700">m=64 · 격차 0.004</text>
+    <text x="777" y="402" text-anchor="middle" fill="#15803d" font-size="14">두 오차가 거의 수렴</text>
+  </g>
+</svg>

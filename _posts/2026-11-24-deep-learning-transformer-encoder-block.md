@@ -153,7 +153,7 @@ token 2 block output: [0.508, -1.397, 0.889]
 
 ## 다음 글 예고
 
-다음 글에서는 Transformer 디코더가 미래 토큰을 보지 못하게 하는 인과 마스크를 손계산하고, 마스크드 셀프 어텐션의 가중치가 어떻게 달라지는지 확인한다.
+다음 글에서는 [Transformer 디코더가 미래 토큰을 보지 못하게 하는 인과 마스크를 손계산하고, 마스크드 셀프 어텐션의 가중치가 어떻게 달라지는지 확인한다]({{ '/posts/deep-learning-transformer-causal-mask/' | relative_url }}).
 
 ## 참고 자료
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 620" role="img" aria-labelledby="title desc">
+  <title id="title">Transformer 인과 마스크 계산</title>
+  <desc id="desc">네 위치의 어텐션 점수 행렬에서 현재보다 오른쪽인 미래 칸을 가려 아래 삼각형만 허용하고, 두 번째 위치의 가중치와 출력을 계산하는 그림이다.</desc>
+  <rect width="980" height="620" rx="22" fill="#f8fbf9"/>
+  <text x="42" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#183d32">Transformer 인과 마스크: 미래 점수를 0의 가중치로</text>
+  <text x="42" y="82" font-family="Arial, sans-serif" font-size="16" fill="#48665d">행은 쿼리 위치, 열은 키 위치다. 현재보다 오른쪽인 칸만 가린다.</text>
+
+  <g font-family="Arial, sans-serif">
+    <text x="270" y="125" text-anchor="middle" font-size="18" font-weight="700" fill="#255f8c">마스크 적용 전 점수</text>
+    <text x="690" y="125" text-anchor="middle" font-size="18" font-weight="700" fill="#1d674e">인과 마스크 적용 후</text>
+
+    <g font-size="16" text-anchor="middle" dominant-baseline="middle">
+      <text x="150" y="166" fill="#48665d">키 1</text><text x="230" y="166" fill="#48665d">키 2</text><text x="310" y="166" fill="#48665d">키 3</text><text x="390" y="166" fill="#48665d">키 4</text>
+      <text x="570" y="166" fill="#48665d">키 1</text><text x="650" y="166" fill="#48665d">키 2</text><text x="730" y="166" fill="#48665d">키 3</text><text x="810" y="166" fill="#48665d">키 4</text>
+      <text x="84" y="215" fill="#48665d">쿼리 1</text><text x="84" y="275" fill="#48665d">쿼리 2</text><text x="84" y="335" fill="#48665d">쿼리 3</text><text x="84" y="395" fill="#48665d">쿼리 4</text>
+      <text x="504" y="215" fill="#48665d">쿼리 1</text><text x="504" y="275" fill="#48665d">쿼리 2</text><text x="504" y="335" fill="#48665d">쿼리 3</text><text x="504" y="395" fill="#48665d">쿼리 4</text>
+    </g>
+
+    <g stroke="#9eb9ca" stroke-width="2" font-size="18" text-anchor="middle" dominant-baseline="middle">
+      <rect x="110" y="185" width="80" height="60" fill="#ffffff"/><rect x="190" y="185" width="80" height="60" fill="#ffffff"/><rect x="270" y="185" width="80" height="60" fill="#ffffff"/><rect x="350" y="185" width="80" height="60" fill="#ffffff"/>
+      <rect x="110" y="245" width="80" height="60" fill="#ffffff"/><rect x="190" y="245" width="80" height="60" fill="#ffffff"/><rect x="270" y="245" width="80" height="60" fill="#ffffff"/><rect x="350" y="245" width="80" height="60" fill="#ffffff"/>
+      <rect x="110" y="305" width="80" height="60" fill="#ffffff"/><rect x="190" y="305" width="80" height="60" fill="#ffffff"/><rect x="270" y="305" width="80" height="60" fill="#ffffff"/><rect x="350" y="305" width="80" height="60" fill="#ffffff"/>
+      <rect x="110" y="365" width="80" height="60" fill="#ffffff"/><rect x="190" y="365" width="80" height="60" fill="#ffffff"/><rect x="270" y="365" width="80" height="60" fill="#ffffff"/><rect x="350" y="365" width="80" height="60" fill="#ffffff"/>
+      <g fill="#183d32" stroke="none"><text x="150" y="215">2</text><text x="230" y="215">1</text><text x="310" y="215">0</text><text x="390" y="215">-1</text><text x="150" y="275">1</text><text x="230" y="275">2</text><text x="310" y="275">0</text><text x="390" y="275">-1</text><text x="150" y="335">0</text><text x="230" y="335">1</text><text x="310" y="335">2</text><text x="390" y="335">-1</text><text x="150" y="395">0</text><text x="230" y="395">1</text><text x="310" y="395">2</text><text x="390" y="395">3</text></g>
+    </g>
+
+    <path d="M448 305h42" fill="none" stroke="#829e94" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <g stroke="#82a69a" stroke-width="2" font-size="18" text-anchor="middle" dominant-baseline="middle">
+      <rect x="530" y="185" width="80" height="60" fill="#dcefe7"/><rect x="610" y="185" width="80" height="60" fill="#f1e7df"/><rect x="690" y="185" width="80" height="60" fill="#f1e7df"/><rect x="770" y="185" width="80" height="60" fill="#f1e7df"/>
+      <rect x="530" y="245" width="80" height="60" fill="#dcefe7"/><rect x="610" y="245" width="80" height="60" fill="#dcefe7"/><rect x="690" y="245" width="80" height="60" fill="#f1e7df"/><rect x="770" y="245" width="80" height="60" fill="#f1e7df"/>
+      <rect x="530" y="305" width="80" height="60" fill="#dcefe7"/><rect x="610" y="305" width="80" height="60" fill="#dcefe7"/><rect x="690" y="305" width="80" height="60" fill="#dcefe7"/><rect x="770" y="305" width="80" height="60" fill="#f1e7df"/>
+      <rect x="530" y="365" width="80" height="60" fill="#dcefe7"/><rect x="610" y="365" width="80" height="60" fill="#dcefe7"/><rect x="690" y="365" width="80" height="60" fill="#dcefe7"/><rect x="770" y="365" width="80" height="60" fill="#dcefe7"/>
+      <g stroke="none"><g fill="#183d32"><text x="570" y="215">2</text><text x="570" y="275">1</text><text x="650" y="275">2</text><text x="570" y="335">0</text><text x="650" y="335">1</text><text x="730" y="335">2</text><text x="570" y="395">0</text><text x="650" y="395">1</text><text x="730" y="395">2</text><text x="810" y="395">3</text></g><g fill="#9b5c45" font-weight="700"><text x="650" y="215">-∞</text><text x="730" y="215">-∞</text><text x="810" y="215">-∞</text><text x="730" y="275">-∞</text><text x="810" y="275">-∞</text><text x="810" y="335">-∞</text></g></g>
+    </g>
+
+    <rect x="114" y="470" width="752" height="108" rx="18" fill="#ffffff" stroke="#9eb9ca" stroke-width="2"/>
+    <text x="150" y="503" font-size="17" font-weight="700" fill="#255f8c">두 번째 위치</text>
+    <text x="290" y="503" font-size="17" fill="#48665d">점수 [1, 2, -∞, -∞]</text>
+    <path d="M485 497h50" fill="none" stroke="#829e94" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="560" y="503" font-size="17" font-weight="700" fill="#1d674e">softmax</text>
+    <text x="150" y="548" font-size="18" fill="#183d32">가중치 [0.2689, 0.7311, 0, 0]</text>
+    <text x="540" y="548" font-size="18" font-weight="700" fill="#1d674e">출력 17.3106</text>
+  </g>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#829e94"/></marker></defs>
+</svg>

@@ -135,7 +135,7 @@ print(f"end_to_end_pass_rate={end_to_end_rate:.0%}")
 
 ## 다음 글 예고
 
-다음 글에서는 평가 실패를 다시 찾을 수 있도록 모델 호출, 도구 호출, 오류, 지연 시간을 한 실행 ID로 연결하는 **추적과 관측성**의 최소 구조를 구현한다.
+다음 글에서는 [모델 호출과 도구 호출을 한 trace의 span으로 연결해 오류와 지연을 찾는 추적·관측성]({{ '/posts/ai-agent-tracing-observability/' | relative_url }})의 최소 구조를 구현한다.
 
 ## 참고 자료
 

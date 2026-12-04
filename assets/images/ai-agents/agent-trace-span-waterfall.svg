@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 에이전트 trace와 span 폭포도</title>
+  <desc id="desc">trace-demo-001의 320밀리초 실행 안에서 모델 계획, 오류가 난 날씨 도구, 성공한 재시도, 최종 답변 span이 부모 agent.run 아래 시간순으로 연결된 구조</desc>
+  <rect width="1200" height="720" rx="28" fill="#f8fafc"/>
+  <text x="60" y="68" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="34" font-weight="700" fill="#0f172a">한 실행을 trace와 span으로 펼쳐 본다</text>
+  <text x="60" y="106" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="19" fill="#475569">trace-demo-001 · 전체 320ms · 오류 span 1개</text>
+
+  <text x="60" y="158" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" fill="#334155">시간</text>
+  <line x1="260" y1="150" x2="1120" y2="150" stroke="#cbd5e1" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle">
+    <text x="260" y="137">0</text>
+    <text x="475" y="137">80</text>
+    <text x="798" y="137">200</text>
+    <text x="1013" y="137">280</text>
+    <text x="1120" y="137">320ms</text>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="2" stroke-dasharray="6 8">
+    <line x1="260" y1="150" x2="260" y2="610"/>
+    <line x1="475" y1="150" x2="475" y2="610"/>
+    <line x1="798" y1="150" x2="798" y2="610"/>
+    <line x1="1013" y1="150" x2="1013" y2="610"/>
+    <line x1="1120" y1="150" x2="1120" y2="610"/>
+  </g>
+
+  <text x="60" y="213" font-family="Consolas, monospace" font-size="18" font-weight="700" fill="#1e3a8a">agent.run</text>
+  <rect x="260" y="180" width="860" height="58" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="690" y="216" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="18" font-weight="700" fill="#1d4ed8">루트 span · 320ms · OK</text>
+
+  <path d="M90 243 V550" stroke="#94a3b8" stroke-width="3"/>
+  <path d="M90 296 H125" stroke="#94a3b8" stroke-width="3"/>
+  <text x="125" y="302" font-family="Consolas, monospace" font-size="17" fill="#334155">model.plan</text>
+  <rect x="260" y="267" width="215" height="58" rx="12" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="367" y="303" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" fill="#6d28d9">80ms · OK</text>
+
+  <path d="M90 383 H125" stroke="#94a3b8" stroke-width="3"/>
+  <text x="125" y="389" font-family="Consolas, monospace" font-size="17" fill="#334155">tool.get_weather</text>
+  <rect x="475" y="354" width="323" height="58" rx="12" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+  <text x="636" y="390" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" fill="#b91c1c">120ms · ERROR</text>
+
+  <path d="M90 470 H125" stroke="#94a3b8" stroke-width="3"/>
+  <text x="125" y="476" font-family="Consolas, monospace" font-size="17" fill="#334155">tool.retry</text>
+  <rect x="798" y="441" width="215" height="58" rx="12" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+  <text x="905" y="477" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="17" font-weight="700" fill="#15803d">80ms · OK</text>
+
+  <path d="M90 557 H125" stroke="#94a3b8" stroke-width="3"/>
+  <text x="125" y="563" font-family="Consolas, monospace" font-size="17" fill="#334155">model.answer</text>
+  <rect x="1013" y="528" width="107" height="58" rx="12" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+  <text x="1066" y="563" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#15803d">40ms</text>
+
+  <rect x="60" y="630" width="1080" height="54" rx="14" fill="#fff7ed"/>
+  <text x="600" y="664" text-anchor="middle" font-family="Arial, 'Noto Sans KR', sans-serif" font-size="18" font-weight="700" fill="#9a3412">최종 성공만 보면 사라지는 첫 도구 오류와 120ms 지연이 span에는 남는다.</text>
+</svg>

@@ -152,7 +152,7 @@ PyTorch의 `scaled_dot_product_attention`에서는 `is_causal=True`로 하삼각
 
 ## 다음 글 예고
 
-다음 글에서는 Transformer 디코더의 마스크드 셀프 어텐션 뒤에 인코더 출력과 연결되는 크로스 어텐션을 붙이고, 쿼리·키·값이 어느 쪽에서 오는지 계산한다.
+다음 글인 [크로스 어텐션이 인코더 출력을 읽는 원리와 실습]({{ '/posts/deep-learning-transformer-cross-attention/' | relative_url }})에서는 Transformer 디코더의 마스크드 셀프 어텐션 뒤에 인코더 출력과 연결되는 크로스 어텐션을 붙이고, 쿼리·키·값이 어느 쪽에서 오는지 계산한다.
 
 ## 참고 자료
 

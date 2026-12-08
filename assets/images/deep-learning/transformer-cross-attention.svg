@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="620" viewBox="0 0 980 620" role="img" aria-labelledby="title desc">
+<title id="title">크로스 어텐션: 디코더 쿼리로 인코더 정보 읽기</title>
+<desc id="desc">두 쿼리와 세 키로 2행 3열 가중치를 만든 뒤 값 10, 20, 40을 섞어 두 출력을 계산한다. 첫 출력은 16.5432, 둘째 출력은 21.6358이다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#475569"/></marker></defs>
+<rect width="980" height="620" rx="20" fill="#f8fafc"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#0f172a">
+<text x="40" y="49" font-size="28" font-weight="700">크로스 어텐션: 두 쿼리 × 세 원문 위치</text>
+<text x="40" y="83" font-size="18" fill="#475569">인공 예제 · 한 헤드 · 투영을 마친 Q, K, V · 학습 성능을 측정하지 않음</text>
+<rect x="40" y="115" width="350" height="135" rx="12" fill="#dbeafe"/>
+<text x="60" y="147" font-size="21" font-weight="700">디코더 표현 → 쿼리 Q</text>
+<text x="60" y="187" font-size="20">q₁ = [1, 0]</text><text x="60" y="222" font-size="20">q₂ = [0, 1]</text>
+<rect x="480" y="115" width="460" height="135" rx="12" fill="#dcfce7"/>
+<text x="500" y="147" font-size="21" font-weight="700">인코더 출력 → 키 K, 값 V</text>
+<text x="500" y="187" font-size="19">K = [[2, 0], [0, 2], [0, 0]]</text>
+<text x="500" y="222" font-size="20">V = [10, 20, 40]  (같은 원문 위치 순서)</text>
+<path d="M215 250V285H350V310 M710 250V285H630V310" stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="150" y="318" width="680" height="150" rx="12" fill="#fff" stroke="#94a3b8"/>
+<text x="175" y="348" font-size="20" font-weight="700">A = softmax(QKᵀ / √2)  ·  각 행의 합 = 1</text>
+<text x="180" y="385" font-size="17" fill="#475569">쿼리 ↓ / 원문 →</text><text x="425" y="385" font-size="17">1</text><text x="565" y="385" font-size="17">2</text><text x="705" y="385" font-size="17">3</text>
+<text x="190" y="420" font-size="20">q₁</text><text x="395" y="420" font-size="22" font-weight="700" fill="#1d4ed8">0.6728</text><text x="535" y="420" font-size="22">0.1636</text><text x="675" y="420" font-size="22">0.1636</text>
+<text x="190" y="452" font-size="20">q₂</text><text x="395" y="452" font-size="22">0.1636</text><text x="535" y="452" font-size="22" font-weight="700" fill="#1d4ed8">0.6728</text><text x="675" y="452" font-size="22">0.1636</text>
+<path d="M490 468V502" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="150" y="510" width="680" height="62" rx="12" fill="#e0e7ff"/>
+<text x="175" y="549" font-size="23" font-weight="700">C = AV → [16.5432, 21.6358]  ·  쿼리마다 출력 하나</text>
+<text x="150" y="602" font-size="17" fill="#475569">모든 원문 위치가 유효함 · 삼각형 인과 마스크 없음 · 표시값만 반올림</text>
+</g></svg>

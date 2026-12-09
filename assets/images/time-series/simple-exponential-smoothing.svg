@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">단순 지수평활의 수준 갱신과 감소하는 가중치</title>
+  <desc id="desc">이전 수준 103.12에서 새 관측값 110과의 차이 6.88 중 40퍼센트를 반영해 새 수준과 다음 예측 105.87을 만들고, 과거 관측값의 가중치가 지수적으로 줄어드는 과정</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; }
+      .accent { fill: #e0f2fe; stroke: #0284c7; stroke-width: 2; }
+      .warm { fill: #fff7ed; stroke: #ea580c; stroke-width: 2; }
+      .result { fill: #ecfdf5; stroke: #059669; stroke-width: 2.5; }
+      .title { font: 700 28px 'Noto Sans KR', 'Malgun Gothic', sans-serif; fill: #0f172a; }
+      .label { font: 700 21px 'Noto Sans KR', 'Malgun Gothic', sans-serif; fill: #0f172a; }
+      .text { font: 500 17px 'Noto Sans KR', 'Malgun Gothic', sans-serif; fill: #334155; }
+      .math { font: 700 20px 'Consolas', monospace; fill: #0f172a; }
+      .small { font: 500 15px 'Noto Sans KR', 'Malgun Gothic', sans-serif; fill: #475569; }
+      .bar { fill: #38bdf8; }
+      .bar-old { fill: #94a3b8; }
+      .arrow { stroke: #64748b; stroke-width: 3; fill: none; marker-end: url(#head); }
+    </style>
+    <marker id="head" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="600" rx="20"/>
+  <text class="title" x="480" y="48" text-anchor="middle">단순 지수평활: 오차의 40%만큼 수준 갱신</text>
+
+  <rect class="panel" x="55" y="85" width="245" height="125" rx="16"/>
+  <text class="label" x="177" y="120" text-anchor="middle">이전 수준</text>
+  <text class="math" x="177" y="162" text-anchor="middle">ℓ(t-1) = 103.12</text>
+  <text class="small" x="177" y="190" text-anchor="middle">지금까지 누적한 수준</text>
+
+  <path class="arrow" d="M300 148 H355"/>
+  <rect class="warm" x="365" y="85" width="230" height="125" rx="16"/>
+  <text class="label" x="480" y="120" text-anchor="middle">새 관측값</text>
+  <text class="math" x="480" y="162" text-anchor="middle">y(t) = 110</text>
+  <text class="small" x="480" y="190" text-anchor="middle">오차 110 - 103.12 = 6.88</text>
+
+  <path class="arrow" d="M595 148 H650"/>
+  <rect class="accent" x="660" y="85" width="245" height="125" rx="16"/>
+  <text class="label" x="782" y="120" text-anchor="middle">수정량</text>
+  <text class="math" x="782" y="162" text-anchor="middle">0.4 × 6.88 ≈ 2.75</text>
+  <text class="small" x="782" y="190" text-anchor="middle">α = 0.4만큼 반영</text>
+
+  <path class="arrow" d="M782 210 C782 255 620 250 570 285"/>
+  <path class="arrow" d="M177 210 C177 255 340 250 390 285"/>
+  <rect class="result" x="260" y="280" width="440" height="88" rx="18"/>
+  <text class="label" x="480" y="315" text-anchor="middle">새 수준 = 103.12 + 2.75 = 105.87</text>
+  <text class="math" x="480" y="348" text-anchor="middle">다음 예측 ŷ(t+1|t) = 105.87</text>
+
+  <text class="label" x="70" y="418">과거로 갈수록 지수적으로 줄어드는 가중치</text>
+  <line x1="80" y1="540" x2="890" y2="540" stroke="#94a3b8" stroke-width="2"/>
+  <rect class="bar" x="115" y="440" width="90" height="100" rx="6"/>
+  <rect class="bar" x="270" y="480" width="90" height="60" rx="6"/>
+  <rect class="bar" x="425" y="504" width="90" height="36" rx="6"/>
+  <rect class="bar-old" x="580" y="518" width="90" height="22" rx="6"/>
+  <rect class="bar-old" x="735" y="527" width="90" height="13" rx="6"/>
+  <text class="math" x="160" y="432" text-anchor="middle">0.4000</text>
+  <text class="math" x="315" y="472" text-anchor="middle">0.2400</text>
+  <text class="math" x="470" y="496" text-anchor="middle">0.1440</text>
+  <text class="math" x="625" y="510" text-anchor="middle">0.0864</text>
+  <text class="math" x="780" y="519" text-anchor="middle">0.0518</text>
+  <text class="small" x="160" y="570" text-anchor="middle">y(t)</text>
+  <text class="small" x="315" y="570" text-anchor="middle">y(t-1)</text>
+  <text class="small" x="470" y="570" text-anchor="middle">y(t-2)</text>
+  <text class="small" x="625" y="570" text-anchor="middle">y(t-3)</text>
+  <text class="small" x="780" y="570" text-anchor="middle">y(t-4)</text>
+</svg>

@@ -22,7 +22,7 @@ math: true
 
 역전파는 손실에서 출발해 이 연산들을 반대 순서로 방문한다. 뒤에서 받은 기울기에 현재 연산의 국소 미분값을 곱해 앞쪽으로 보낸다. 영수증의 마지막 합계에서 시작해 어느 항목이 합계에 얼마나 영향을 주었는지 거슬러 올라가는 셈이다.
 
-여기서 기울기의 부호와 크기를 구분해야 한다. $partial L/partial w=-4$는 현재 지점에서 $w$를 아주 조금 키우면 손실이 감소하는 방향이라는 뜻이다. 절댓값 4는 그 근처의 민감도다. 실제 이동량은 학습률과 최적화 방법까지 정해야 결정된다.
+여기서 기울기의 부호와 크기를 구분해야 한다. $\partial L/\partial w=-4$는 현재 지점에서 $w$를 아주 조금 키우면 손실이 감소하는 방향이라는 뜻이다. 절댓값 4는 그 근처의 민감도다. 실제 이동량은 학습률과 최적화 방법까지 정해야 결정된다.
 
 ## 2. 기호와 수식: 국소 미분값을 곱한다
 
@@ -41,7 +41,7 @@ $$
  \frac{\partial z}{\partial w}
 $$
 
-이 식에서 각 항은 가까이 붙은 한 연산의 국소 미분값이다. $partial L/\partial a=a-y$, $z>0$일 때 ReLU의 미분은 $partial a/\partial z=1$, 그리고 $partial z/\partial w=x$다. 편향은 $partial z/\partial b=1$이므로 같은 방식으로 계산한다.
+이 식에서 각 항은 가까이 붙은 한 연산의 국소 미분값이다. $\partial L/\partial a=a-y$, $z>0$일 때 ReLU의 미분은 $\partial a/\partial z=1$, 그리고 $\partial z/\partial w=x$다. 편향은 $\partial z/\partial b=1$이므로 같은 방식으로 계산한다.
 
 ## 3. 작은 손계산: 손실 2.0에서 기울기 −4까지
 
@@ -60,7 +60,7 @@ $$
 \frac{\partial a}{\partial z}=1
 $$
 
-따라서 $partial L/\partial z=(-2)\times1=-2$다. 선형 결합의 국소 미분값 $partial z/\partial w=x=2$, $partial z/\partial b=1$, $partial z/\partial x=w=3$을 차례로 곱하면 다음 결과를 얻는다.
+따라서 $\partial L/\partial z=(-2)\times1=-2$다. 선형 결합의 국소 미분값 $\partial z/\partial w=x=2$, $\partial z/\partial b=1$, $\partial z/\partial x=w=3$을 차례로 곱하면 다음 결과를 얻는다.
 
 $$
 \frac{\partial L}{\partial w}=-2\times2=-4, \qquad
@@ -124,7 +124,7 @@ difference=2.62e-11
 
 ## 6. 직접 바꿔 보는 연습
 
-먼저 정답 `target`을 `4.0`으로 바꿔 보자. $partial L/\partial a$의 부호가 양수로 바뀌므로 `grad_w`도 양수가 될 것이라고 예상한 뒤 실행한다. 다음으로 `w=-1.0`, `b=-1.0`을 넣어 $z<0$인 경우를 확인한다. ReLU가 0을 출력하고 이 경로의 `grad_w`가 0이 되는지 살펴본다.
+먼저 정답 `target`을 `4.0`으로 바꿔 보자. $\partial L/\partial a$의 부호가 양수로 바뀌므로 `grad_w`도 양수가 될 것이라고 예상한 뒤 실행한다. 다음으로 `w=-1.0`, `b=-1.0`을 넣어 $z<0$인 경우를 확인한다. ReLU가 0을 출력하고 이 경로의 `grad_w`가 0이 되는지 살펴본다.
 
 마지막으로 `epsilon`을 `1e-2`, `1e-5`, `1e-8`로 바꾸어 차이를 비교한다. 간격이 너무 크면 곡선의 국소 기울기를 거칠게 근사하고, 너무 작으면 부동소수점 반올림 오차가 커질 수 있다. 수치 미분은 학습에 쓰기보다 작은 예제의 기울기 검산에 적합하다.
 

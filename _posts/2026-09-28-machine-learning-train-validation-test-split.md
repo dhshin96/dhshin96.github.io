@@ -37,7 +37,7 @@ D = D_{\mathrm{train}} \cup D_{\mathrm{val}} \cup D_{\mathrm{test}},
 D_{\mathrm{train}} \cap D_{\mathrm{val}} = D_{\mathrm{train}} \cap D_{\mathrm{test}} = D_{\mathrm{val}} \cap D_{\mathrm{test}} = \varnothing.
 $$
 
-학습 세트 $D_{\mathrm{train}}$으로 후보 규칙 $f_1,f_2$를 만든다. 검증 세트에서 실제 점수 $y_i$와 예측 $hat y_i=f(x_i)$의 차이를 평균낸 MAE로 후보를 비교한다.
+학습 세트 $D_{\mathrm{train}}$으로 후보 규칙 $f_1,f_2$를 만든다. 검증 세트에서 실제 점수 $y_i$와 예측 $\hat y_i=f(x_i)$의 차이를 평균낸 MAE로 후보를 비교한다.
 
 $$
 \operatorname{MAE}(f;D)=\frac{1}{|D|}\sum_{(x_i,y_i)\in D}|y_i-f(x_i)|.

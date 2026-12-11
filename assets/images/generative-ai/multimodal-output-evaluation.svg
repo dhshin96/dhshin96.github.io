@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">멀티모달 답변: 필드 정확도와 전체 통과율</title>
+<desc id="desc">직접 만든 네 차트의 정답과 모의 답변을 비교한다. 여덟 필드 중 다섯 개, 네 답변 중 한 개가 통과한다.</desc>
+<rect width="1200" height="900" fill="#f3f6fb"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#182b45">
+<text x="48" y="56" font-size="34" fill="#182b45" font-weight="700">이미지 답변 평가: 두 개의 분모</text>
+<text x="48" y="91" font-size="21" fill="#4b6079" font-weight="400">인공 차트 · 수작업 모의 답변 · 실제 모델의 인식 성능 측정 아님</text>
+<rect x="48" y="118" width="258" height="232" rx="16" fill="#fff" stroke="#d3deec"/>
+<text x="66" y="150" font-size="23" fill="#182b45" font-weight="700">A 차트</text>
+<path d="M70 294 H284" stroke="#8da0b8" stroke-width="2"/>
+<rect x="80" y="258" width="30" height="36" rx="3" fill="#247f93"/>
+<text x="85" y="250" font-size="19" fill="#182b45" font-weight="400">3</text>
+<rect x="128" y="222" width="30" height="72" rx="3" fill="#247f93"/>
+<text x="133" y="214" font-size="19" fill="#182b45" font-weight="400">6</text>
+<rect x="176" y="186" width="30" height="108" rx="3" fill="#247f93"/>
+<text x="181" y="178" font-size="19" fill="#182b45" font-weight="400">9</text>
+<text x="66" y="332" font-size="20" fill="#182b45" font-weight="400">정답: (3, 9)</text>
+<rect x="330" y="118" width="258" height="232" rx="16" fill="#fff" stroke="#d3deec"/>
+<text x="348" y="150" font-size="23" fill="#182b45" font-weight="700">B 차트</text>
+<path d="M352 294 H566" stroke="#8da0b8" stroke-width="2"/>
+<rect x="362" y="246" width="30" height="48" rx="3" fill="#247f93"/>
+<text x="367" y="238" font-size="19" fill="#182b45" font-weight="400">4</text>
+<rect x="410" y="198" width="30" height="96" rx="3" fill="#247f93"/>
+<text x="415" y="190" font-size="19" fill="#182b45" font-weight="400">8</text>
+<rect x="458" y="270" width="30" height="24" rx="3" fill="#247f93"/>
+<text x="463" y="262" font-size="19" fill="#182b45" font-weight="400">2</text>
+<rect x="506" y="234" width="30" height="60" rx="3" fill="#247f93"/>
+<text x="511" y="226" font-size="19" fill="#182b45" font-weight="400">5</text>
+<text x="348" y="332" font-size="20" fill="#182b45" font-weight="400">정답: (4, 8)</text>
+<rect x="612" y="118" width="258" height="232" rx="16" fill="#fff" stroke="#d3deec"/>
+<text x="630" y="150" font-size="23" fill="#182b45" font-weight="700">C 차트</text>
+<path d="M634 294 H848" stroke="#8da0b8" stroke-width="2"/>
+<rect x="644" y="222" width="30" height="72" rx="3" fill="#247f93"/>
+<text x="649" y="214" font-size="19" fill="#182b45" font-weight="400">6</text>
+<rect x="692" y="258" width="30" height="36" rx="3" fill="#247f93"/>
+<text x="697" y="250" font-size="19" fill="#182b45" font-weight="400">3</text>
+<text x="630" y="332" font-size="20" fill="#182b45" font-weight="400">정답: (2, 6)</text>
+<rect x="894" y="118" width="258" height="232" rx="16" fill="#fff" stroke="#d3deec"/>
+<text x="912" y="150" font-size="23" fill="#182b45" font-weight="700">D 차트</text>
+<path d="M916 294 H1130" stroke="#8da0b8" stroke-width="2"/>
+<rect x="926" y="234" width="30" height="60" rx="3" fill="#247f93"/>
+<text x="931" y="226" font-size="19" fill="#182b45" font-weight="400">5</text>
+<rect x="974" y="270" width="30" height="24" rx="3" fill="#247f93"/>
+<text x="979" y="262" font-size="19" fill="#182b45" font-weight="400">2</text>
+<rect x="1022" y="246" width="30" height="48" rx="3" fill="#247f93"/>
+<text x="1027" y="238" font-size="19" fill="#182b45" font-weight="400">4</text>
+<text x="912" y="332" font-size="20" fill="#182b45" font-weight="400">정답: (3, 5)</text>
+<text x="48" y="391" font-size="23" fill="#182b45" font-weight="700">채점 규칙: 정수 자료형과 값이 모두 맞아야 해당 필드 통과</text>
+<rect x="48" y="414" width="1104" height="246" rx="12" fill="#fff" stroke="#d3deec"/>
+<text x="68" y="450" font-size="20" fill="#182b45" font-weight="700">질문</text>
+<text x="175" y="450" font-size="20" fill="#182b45" font-weight="700">모의 답변 (개수, 최댓값)</text>
+<text x="410" y="450" font-size="20" fill="#182b45" font-weight="700">필드 통과</text>
+<text x="645" y="450" font-size="20" fill="#182b45" font-weight="700">전체 통과</text>
+<text x="842" y="450" font-size="20" fill="#182b45" font-weight="700">실패 원인</text>
+<text x="68" y="490" font-size="22" fill="#182b45" font-weight="400">A</text>
+<text x="175" y="490" font-size="22" fill="#182b45" font-weight="400">(3, 9)</text>
+<text x="410" y="490" font-size="22" fill="#182b45" font-weight="400">2 / 2</text>
+<text x="645" y="490" font-size="22" fill="#182b45" font-weight="400">통과</text>
+<text x="842" y="490" font-size="22" fill="#182b45" font-weight="400">없음</text>
+<path d="M64 503 H1136" stroke="#e4eaf2"/>
+<text x="68" y="538" font-size="22" fill="#182b45" font-weight="400">B</text>
+<text x="175" y="538" font-size="22" fill="#182b45" font-weight="400">(4, 7)</text>
+<text x="410" y="538" font-size="22" fill="#182b45" font-weight="400">1 / 2</text>
+<text x="645" y="538" font-size="22" fill="#182b45" font-weight="400">실패</text>
+<text x="842" y="538" font-size="22" fill="#182b45" font-weight="400">최댓값 오류</text>
+<path d="M64 551 H1136" stroke="#e4eaf2"/>
+<text x="68" y="586" font-size="22" fill="#182b45" font-weight="400">C</text>
+<text x="175" y="586" font-size="22" fill="#182b45" font-weight="400">(3, 6)</text>
+<text x="410" y="586" font-size="22" fill="#182b45" font-weight="400">1 / 2</text>
+<text x="645" y="586" font-size="22" fill="#182b45" font-weight="400">실패</text>
+<text x="842" y="586" font-size="22" fill="#182b45" font-weight="400">개수 오류</text>
+<path d="M64 599 H1136" stroke="#e4eaf2"/>
+<text x="68" y="634" font-size="22" fill="#182b45" font-weight="400">D</text>
+<text x="175" y="634" font-size="22" fill="#182b45" font-weight="400">(3, "5")</text>
+<text x="410" y="634" font-size="22" fill="#182b45" font-weight="400">1 / 2</text>
+<text x="645" y="634" font-size="22" fill="#182b45" font-weight="400">실패</text>
+<text x="842" y="634" font-size="22" fill="#182b45" font-weight="400">문자열 자료형</text>
+<path d="M64 647 H1136" stroke="#e4eaf2"/>
+<rect x="48" y="690" width="540" height="159" rx="16" fill="#e1edf3"/>
+<text x="72" y="725" font-size="24" fill="#182b45" font-weight="700">필드 정확도</text>
+<text x="72" y="774" font-size="33" fill="#145b73" font-weight="700">5 / 8 = 62.5%</text>
+<text x="72" y="819" font-size="21" fill="#182b45" font-weight="400">분모: 4질문 × 2필드</text>
+<rect x="612" y="690" width="540" height="159" rx="16" fill="#e1edf3"/>
+<text x="636" y="725" font-size="24" fill="#182b45" font-weight="700">전체 통과율</text>
+<text x="636" y="774" font-size="33" fill="#145b73" font-weight="700">1 / 4 = 25.0%</text>
+<text x="636" y="819" font-size="21" fill="#182b45" font-weight="400">분모: 4질문 · 두 필드 모두 통과</text>
+</g></svg>

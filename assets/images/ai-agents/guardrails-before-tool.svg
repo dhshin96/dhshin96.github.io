@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">도구 실행 전 가드레일 검사</title>
+  <desc id="desc">고정 요청 네 건이 도구 이름, 필드와 자료형, 좌표 범위 검사를 거친다. 정상 요청 한 건만 위치를 변경하고 나머지 세 건은 상태 변경 없이 차단된다.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6" fill="#52677f"/></marker></defs>
+  <rect width="1200" height="720" fill="#f5f7fb"/>
+  <g font-family="Malgun Gothic, sans-serif" fill="#172d46">
+    <text x="60" y="73" font-size="32" font-weight="700">가드레일: 검사 통과 뒤에만 도구 실행</text>
+    <text x="60" y="113" font-size="20">고정 모의 예제 · 좌표 0~3 포함 · 순서대로 처리</text>
+    <rect x="60" y="165" width="295" height="285" rx="16" fill="white" stroke="#ccd7e4"/>
+    <text x="85" y="207" font-size="24" font-weight="700">제안된 요청 4건</text>
+    <text x="85" y="259" font-size="22">move(2, 1)</text>
+    <text x="85" y="306" font-size="22">move(4, 1)</text>
+    <text x="85" y="353" font-size="22">move(True, 1)</text>
+    <text x="85" y="400" font-size="22">erase(1, 1)</text>
+    <path d="M355 300 H420" stroke="#52677f" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="435" y="165" width="310" height="285" rx="16" fill="#e7efff" stroke="#8daee0"/>
+    <text x="460" y="207" font-size="24" font-weight="700">실행 직전 검사</text>
+    <text x="460" y="263" font-size="22">① 도구 이름 허용</text>
+    <text x="460" y="312" font-size="22">② 필드·자료형 일치</text>
+    <text x="460" y="361" font-size="22">③ 좌표 범위 안</text>
+    <text x="460" y="415" font-size="19">하나라도 실패하면 차단</text>
+    <path d="M745 270 H815" stroke="#52677f" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="830" y="195" width="310" height="160" rx="16" fill="#dff3eb" stroke="#8bbdab"/>
+    <text x="855" y="239" font-size="24" font-weight="700">통과 1건 → 실행</text>
+    <text x="855" y="287" font-size="22">위치 (0, 0) → (2, 1)</text>
+    <text x="855" y="325" font-size="20">실제 실행 횟수: 1</text>
+    <path d="M590 450 V495" stroke="#52677f" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="435" y="510" width="705" height="115" rx="16" fill="#ffebe6" stroke="#ddaa9b"/>
+    <text x="460" y="552" font-size="24" font-weight="700">차단 3건 → 도구 호출 없음</text>
+    <text x="460" y="594" font-size="21">범위 밖 · 불리언 좌표 · 미허용 도구 → 위치 유지</text>
+    <text x="60" y="678" font-size="19" fill="#52677f">이 그림은 검사 순서를 설명합니다. 실제 시스템의 보안 성능을 측정한 결과가 아닙니다.</text>
+  </g>
+</svg>

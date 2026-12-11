@@ -141,7 +141,7 @@ print(f'slowest={slowest["name"]} {slowest["duration_ms"]}ms')
 
 ## 다음 글 예고
 
-다음 글에서는 실행 전후에 반드시 지켜야 할 조건을 두고, 위험한 도구 호출을 실행 전에 막는 **가드레일**의 최소 구조를 구현한다.
+다음 글에서는 [가드레일로 도구 실행 전 조건을 검사하는 방법]({{ '/posts/ai-agent-guardrails-tool-validation/' | relative_url }})을 배우고, 차단된 요청이 상태를 바꾸지 않는지 Python으로 확인한다.
 
 ## 참고 자료
 

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">표준화의 학습 범위와 데이터 누수</title>
+  <desc id="desc">학습점 A 0,0 레이블 0과 B 2,10 레이블 1로 평균과 표준편차를 계산한다. 검증점 Q 1.5,0과 R 1,100은 변환에만 사용한다. 학습 전용 표준편차는 1,5이고 Q의 제곱거리는 2.250,4.250으로 A를 선택한다. 검증까지 혼합하면 표준편차 0.740,42.057로 거리가 4.114,0.514가 되어 B를 선택한다.</desc>
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <g font-family="Malgun Gothic, sans-serif">
+    <text x="40" y="46" font-size="26" font-weight="700" fill="#0f172a">눈금은 학습 자료로 정하고, 검증에는 그대로 적용한다</text>
+    <text x="40" y="77" font-size="16" fill="#475569">인공 예제 · 1-최근접 이웃 · Q=(1.5, 0), R=(1, 100)</text>
+    <rect x="40" y="106" width="880" height="234" rx="14" fill="white" stroke="#94a3b8"/>
+    <text x="64" y="142" font-size="21" font-weight="700" fill="#166534">학습 전용 fit → 같은 눈금으로 transform → 예측</text>
+    <rect x="64" y="167" width="236" height="105" rx="10" fill="#dbeafe"/>
+    <text x="80" y="196" font-size="17" fill="#1e3a8a">학습 A=(0, 0) → 0</text>
+    <text x="80" y="225" font-size="17" fill="#1e3a8a">학습 B=(2, 10) → 1</text>
+    <text x="80" y="253" font-size="15" fill="#334155">두 점만 통계량 계산에 사용</text>
+    <path d="M308 216 H345" stroke="#2563eb" stroke-width="3"/>
+    <path d="M337 209 L345 216 L337 223" fill="none" stroke="#2563eb" stroke-width="3"/>
+    <text x="360" y="195" font-size="17" fill="#334155">평균 (1, 5)</text>
+    <text x="360" y="226" font-size="17" fill="#334155">표준편차 (1, 5)</text>
+    <text x="360" y="257" font-size="15" fill="#475569">학습·검증 모두에 적용</text>
+    <path d="M572 216 H609" stroke="#2563eb" stroke-width="3"/>
+    <path d="M601 209 L609 216 L601 223" fill="none" stroke="#2563eb" stroke-width="3"/>
+    <text x="628" y="195" font-size="17" fill="#334155">Q → A: d² = 2.250</text>
+    <text x="628" y="226" font-size="17" fill="#334155">Q → B: d² = 4.250</text>
+    <text x="628" y="258" font-size="20" font-weight="700" fill="#166534">A 선택 · 예측 0</text>
+    <text x="64" y="310" font-size="17" fill="#475569">검증 Q·R → 저장된 평균·표준편차로 변환만 수행 (fit에 넣지 않음)</text>
+    <rect x="40" y="361" width="880" height="127" rx="14" fill="#fff7ed" stroke="#c2410c"/>
+    <text x="64" y="396" font-size="20" font-weight="700" fill="#9a3412">누수: A·B·Q·R을 함께 써서 눈금을 구하면</text>
+    <text x="64" y="431" font-size="17" fill="#7c2d12">표준편차 (0.740, 42.057) → Q의 d²: A 4.114 / B 0.514 → B 선택</text>
+    <text x="64" y="463" font-size="17" fill="#7c2d12">R의 큰 두 번째 특성값이 거리의 비중을 바꾼다 · Q 예측 0 → 1</text>
+    <text x="40" y="527" font-size="16" fill="#475569">목적: 정보가 섞이는 경로 확인. 네 점의 결과는 일반화 성능이나 점수 상승의 보장이 아니다.</text>
+  </g>
+</svg>

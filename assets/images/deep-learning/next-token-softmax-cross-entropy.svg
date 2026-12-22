@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="640" viewBox="0 0 980 640" role="img" aria-labelledby="title desc">
+<title id="title">다음 토큰 확률과 정답 손실: 한 위치의 출력층</title>
+<desc id="desc">디코더 출력 [1,0]을 가중치 W로 투영해 로짓 [2,1,0]을 만든다. 가, 나, 종료 토큰의 확률은 0.6652, 0.2447, 0.0900이다. 정답 가의 음의 자연로그는 0.4076이다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#475569"/></marker></defs>
+<rect width="980" height="640" rx="20" fill="#f8fafc"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#0f172a">
+<text x="40" y="50" font-size="28" font-weight="700">다음 토큰: 표현 → 점수 → 확률 → 손실</text>
+<text x="40" y="84" font-size="18" fill="#475569">인공 예제 · 어휘 3개 · 첫 위치만 표시 · 디코더 본체와 학습은 생략</text>
+<rect x="40" y="118" width="250" height="158" rx="12" fill="#dbeafe"/>
+<text x="60" y="152" font-size="21" font-weight="700">최종 디코더 출력</text>
+<text x="60" y="197" font-size="24">h = [1, 0]</text>
+<text x="60" y="244" font-size="18">좌표 2개 · 확률 아님</text>
+<path d="M290 197H350" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="362" y="118" width="275" height="158" rx="12" fill="#e0e7ff"/>
+<text x="382" y="152" font-size="21" font-weight="700">출력층: z = hW + b</text>
+<text x="382" y="191" font-size="21">W = [[2, 1, 0],</text>
+<text x="438" y="222" font-size="21">[0, 1, 2]]</text>
+<text x="382" y="254" font-size="18">2행 × 3열 · b = [0, 0, 0]</text>
+<path d="M637 197H699" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="712" y="118" width="228" height="158" rx="12" fill="#fef3c7"/>
+<text x="732" y="152" font-size="21" font-weight="700">어휘별 로짓</text>
+<text x="732" y="198" font-size="23">z = [2, 1, 0]</text>
+<text x="732" y="244" font-size="18">순서: 가, 나, &lt;eos&gt;</text>
+<path d="M826 276V305H490V333" stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="40" y="346" width="900" height="151" rx="12" fill="#fff" stroke="#94a3b8"/>
+<text x="62" y="382" font-size="22" font-weight="700">어휘 방향 softmax · 한 위치의 확률 합 = 1</text>
+<text x="62" y="420" font-size="19" fill="#475569">최댓값 빼기: [0, −1, −2] → 지수화 → 합으로 나누기</text>
+<text x="62" y="467" font-size="24" fill="#166534">가: 0.6652 (정답)</text>
+<text x="397" y="467" font-size="24">나: 0.2447</text>
+<text x="662" y="467" font-size="24">&lt;eos&gt;: 0.0900</text>
+<path d="M490 497V532" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="180" y="545" width="620" height="61" rx="12" fill="#dcfce7"/>
+<text x="208" y="584" font-size="24" font-weight="700">정답 손실 L = −ln p(가) ≈ 0.4076</text>
+</g>
+</svg>

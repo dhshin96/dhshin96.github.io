@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="544" viewBox="0 0 960 544" role="img" aria-labelledby="title desc">
+  <title id="title">4일 차 예측에 쓰는 이동평균 창</title>
+  <desc id="desc">직전 3일의 10, 14, 12를 평균하면 12.00이다. 창에 4일 차 정답 20이 포함되면 평균은 15.33이다.</desc>
+  <rect width="960" height="544" rx="24" fill="#f5f7fb"/>
+  <g font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" fill="#172c43">
+    <text x="56" y="65" font-size="33" font-weight="bold">4일 차 예측에 쓰는 이동평균 창</text>
+    <text x="56" y="104" font-size="22">3일 차 관측 직후, 4일 차 값은 아직 알 수 없다.</text>
+    <rect x="56" y="139" width="848" height="124" rx="16" fill="#fff"/>
+    <rect x="72" y="153" width="600" height="96" rx="10" fill="#e0f1ef" stroke="#17786d" stroke-width="2"/>
+    <rect x="688" y="153" width="200" height="96" rx="10" fill="#f9ebe6" stroke="#aa4931" stroke-width="2"/>
+    <g text-anchor="middle">
+      <g font-size="21">
+        <text x="172" y="190">1일 차</text>
+        <text x="372" y="190">2일 차</text>
+        <text x="572" y="190">3일 차</text>
+        <text x="788" y="190">4일 차 정답</text>
+      </g>
+      <g font-size="29" font-weight="bold">
+        <text x="172" y="228">10</text>
+        <text x="372" y="228">14</text>
+        <text x="572" y="228">12</text>
+        <text x="788" y="228">20</text>
+      </g>
+    </g>
+    <path d="M272 163v75m200-75v75" stroke="#99beb9"/>
+    <path d="M72 279v15h600v-15" fill="none" stroke="#17786d" stroke-width="3"/>
+    <text x="72" y="335" font-size="23" font-weight="bold" fill="#145d57">직전 3일</text>
+    <text x="273" y="335" font-size="25">(10 + 14 + 12) ÷ 3 = 12.00</text>
+    <path d="M272 365v15h616v-15" fill="none" stroke="#aa4931" stroke-width="3"/>
+    <text x="72" y="421" font-size="23" font-weight="bold" fill="#923c2b">정답 포함</text>
+    <text x="273" y="421" font-size="25">(14 + 12 + 20) ÷ 3 ≈ 15.33</text>
+    <path d="M56 458h848" stroke="#b9c6d3"/>
+    <text x="56" y="504" font-size="22">평균 창의 마지막 날을 예측 대상일 바로 앞에 둔다.</text>
+  </g>
+</svg>
